@@ -1,4 +1,4 @@
-[Home](Home)
-[About](About)
-[Contact](Contact)
-[Instalaciones](Instalaciones)
+### [Home](Home)
+### [About](About)
+### [Contact](Contact)
+### [Instalaciones](Instalaciones)
